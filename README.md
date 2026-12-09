@@ -20,7 +20,7 @@ I design, build and run LLM pipelines and agent systems with AI coding agents (C
 - Built a two-tier LLM pipeline: local Ollama for overnight processing and Gemini for interactive questions, grounded in match data stored in ChromaDB.
 - Wrote a parser for a replay format that the standard mgz library reader fails on.
 - Captured and transcribed encrypted Discord voice-channel audio (330 of 333 frames decrypted cleanly in testing).
-- Measured how much unit production could be attributed to a player across the full replay corpus, and reported the lower true figure: about 9%, not the early 18 to 22% estimate.
+- Measured ownership attribution across the full replay corpus: about 7% of unit-production commands attributed to a player with no guessing (1,630 of 22,661 across 30 replays).
 - Containerised with Docker, with a deployment guide for a free cloud VM and a pytest suite in CI.
 
 **Multi-agent engineering team** (private tooling, in daily use since Jul 2026)
