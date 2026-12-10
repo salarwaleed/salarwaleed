@@ -13,9 +13,9 @@ I design, build and run LLM pipelines and agent systems with AI coding agents (C
 
 ## Featured projects
 
-**[aoe2-replay-coach](https://github.com/salarwaleed/aoe2-replay-coach) (Teletron, Jun to Jul 2026)**: a game-replay coaching Discord bot for Age of Empires II.
+**[game-replay-coach](https://github.com/salarwaleed/game-replay-coach) (Teletron, Jun to Jul 2026)**: a game-replay coaching Discord bot for Age of Empires II.
 
-[![CI](https://github.com/salarwaleed/aoe2-replay-coach/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/salarwaleed/aoe2-replay-coach/actions/workflows/ci.yml)
+[![CI](https://github.com/salarwaleed/game-replay-coach/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/salarwaleed/game-replay-coach/actions/workflows/ci.yml)
 
 - Built a two-tier LLM pipeline: local Ollama for overnight processing and Gemini for interactive questions, grounded in match data stored in ChromaDB.
 - Wrote a parser for a replay format that the standard mgz library reader fails on.
